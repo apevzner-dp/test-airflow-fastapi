@@ -1,0 +1,7 @@
+# good version
+#fastapi==0.104.1
+
+# airflow version
+fastapi==0.117.1
+
+uvicorn==0.38.0
